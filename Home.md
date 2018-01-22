@@ -1,5 +1,3 @@
-Welcome to the Ucher wiki!
-
 Resume
 
 Objective
